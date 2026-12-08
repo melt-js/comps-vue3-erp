@@ -1,0 +1,18 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-erp",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Erp",
+  "assetsLibrary": "MeltCompsVue3ErpMaterial",
+  "components": [
+    "ErpStockGauge",
+    "ErpOrderFlow",
+    "ErpBomTree",
+    "ErpCostBreakdown",
+    "ErpBatchTrace",
+    "ErpApp"
+  ],
+  "material": "030ecdf6e107456d/material.js",
+  "hel": "030ecdf6e107456d/hel.js",
+  "umd": "030ecdf6e107456d/umd.js"
+}
